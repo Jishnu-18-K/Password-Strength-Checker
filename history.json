@@ -1,0 +1,74 @@
+[
+  {
+    "timestamp": "2026-07-13T19:16:38",
+    "password_hash": "ad8ffa9603f3ba99",
+    "score": 100,
+    "rating": "Very Strong",
+    "entropy": 104.87,
+    "length": 16
+  },
+  {
+    "timestamp": "2026-07-13T19:16:34",
+    "password_hash": "8eb37c0c5d98e62c",
+    "score": 72,
+    "rating": "Strong",
+    "entropy": 73.05,
+    "length": 12
+  },
+  {
+    "timestamp": "2026-07-13T19:16:33",
+    "password_hash": "8eb37c0c5d98e62c",
+    "score": 72,
+    "rating": "Strong",
+    "entropy": 73.05,
+    "length": 12
+  },
+  {
+    "timestamp": "2026-07-13T19:16:33",
+    "password_hash": "8eb37c0c5d98e62c",
+    "score": 72,
+    "rating": "Strong",
+    "entropy": 73.05,
+    "length": 12
+  },
+  {
+    "timestamp": "2026-07-13T19:16:33",
+    "password_hash": "8eb37c0c5d98e62c",
+    "score": 72,
+    "rating": "Strong",
+    "entropy": 73.05,
+    "length": 12
+  },
+  {
+    "timestamp": "2026-07-13T19:16:33",
+    "password_hash": "8eb37c0c5d98e62c",
+    "score": 72,
+    "rating": "Strong",
+    "entropy": 73.05,
+    "length": 12
+  },
+  {
+    "timestamp": "2026-07-13T19:16:32",
+    "password_hash": "8eb37c0c5d98e62c",
+    "score": 72,
+    "rating": "Strong",
+    "entropy": 73.05,
+    "length": 12
+  },
+  {
+    "timestamp": "2026-07-13T19:16:32",
+    "password_hash": "8eb37c0c5d98e62c",
+    "score": 72,
+    "rating": "Strong",
+    "entropy": 73.05,
+    "length": 12
+  },
+  {
+    "timestamp": "2026-07-13T19:16:31",
+    "password_hash": "8eb37c0c5d98e62c",
+    "score": 72,
+    "rating": "Strong",
+    "entropy": 73.05,
+    "length": 12
+  }
+]
